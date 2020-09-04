@@ -18,6 +18,8 @@
    configuration and the endpoints by using different variable group specific to environments.
    ![](https://user-images.githubusercontent.com/32663037/92232949-0b173c80-eecd-11ea-894f-9ac86ed39b6e.png)
    ![](https://user-images.githubusercontent.com/32663037/92233102-4c0f5100-eecd-11ea-8dea-38026471b113.png)
+
+**Create Release Pipelines: YML Approach**
   
    
  
