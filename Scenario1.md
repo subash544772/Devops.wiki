@@ -4,7 +4,8 @@
 
 **Create Release Pipleines:**
 
-1) Create a release pipeline named as Fast carz deployment 
-2) Add the artifacts from the selected Build Fastcarz_CI using the option from selcting specific branch with tags where will will select to pick the artifacts from master branch builds.
-3)Create three different Stages Dev,QA,Prod. 
+1.Create a release pipeline named as Fast carz deployment 
+2.Add the artifacts from the selected Build Fastcarz_CI using the option from selcting specific branch with tags where will will select to pick the 
+     artifacts from master branch builds.
+3.Create three different Stages Dev,QA,Prod. 
   
