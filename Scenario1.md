@@ -13,5 +13,6 @@
    ![](https://user-images.githubusercontent.com/32663037/92230238-6d217300-eec8-11ea-9f79-2f268b3c23de.png)
 5) Deployment to QA and Prod will be happening through approval process. The deployment life cycle will be DEV--->QA--->Prod
    ![](https://user-images.githubusercontent.com/32663037/92230658-208a6780-eec9-11ea-9b21-eaa2a7ff372e.png)
+   ![](https://user-images.githubusercontent.com/32663037/92230963-91318400-eec9-11ea-8014-38cb8e24a688.png)
  
   
