@@ -20,6 +20,13 @@
    ![](https://user-images.githubusercontent.com/32663037/92233102-4c0f5100-eecd-11ea-8dea-38026471b113.png)
 
 **Create Release Pipelines: YAML Approach**
+
+1) Create a release in the pipeline section of the azure devops using the azure-pipelines-release.yml file. This file will make a call to template file 
+   deploy.yml which has all the deployment tasks .
+2) Pipeline file has the stages and dependency on environments .
+3) Variables can be managed in azure devops library section for multiple environments. 
+4) manual approval checks are supported on environments using the below steps.
+  
   
    
  
