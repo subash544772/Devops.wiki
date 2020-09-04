@@ -26,6 +26,7 @@
 2) Pipeline file has the stages and dependency on environments .
 3) Variables can be managed in azure devops library section for multiple environments. 
 4) manual approval checks are supported on environments using the below steps.
+   ![](https://user-images.githubusercontent.com/32663037/92237630-4fa6d600-eed5-11ea-8815-59ed0314799e.png)
   
   
    
