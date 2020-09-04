@@ -21,7 +21,10 @@
 5) Create a release pipeline called template deployment and add the artifacts from the build pipeline on the above step.
    ![](https://user-images.githubusercontent.com/32663037/92257136-55f77b00-eef2-11ea-83dd-f6891581f5bd.png)
 6) Add the deployment tasks as resource group deployment.
-7) We can pass the admin password as a parameters in template parameters file or else we can create a variable group linking to the key vault . For 
+7) ARM template deployment supports Incremental and complete Mode . Generally we will be using Incremental mode deployment. With Complete mode it will 
+  remove all the resources and recreates it .With Incremental mode it will check for the new addition along with the existing one if not present creates 
+  those resources. 
+8) We can pass the admin password as a parameters in template parameters file or else we can create a variable group linking to the key vault . For 
    multiple environment deployment we can manage it using multiple parameters file or variable groups.
    ![](https://user-images.githubusercontent.com/32663037/92258121-f8642e00-eef3-11ea-8002-25be257b9404.png)
 
