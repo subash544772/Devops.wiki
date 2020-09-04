@@ -13,6 +13,7 @@
 3)key vault should be enabled with enabledForTemplateDeployment property. This property must be true before the template deployment process can access the 
   secrets that are defined in the key vault.
 4) Adds a secret to the key vault. The secret stores the VM administrator password.
-   ex: **az keyvault create --location eastus --name subashtest --resource-group subashtest --enabled-for-template-deployment true**
+   ex: 
+       **az keyvault create --location eastus --name subashtest --resource-group subashtest --enabled-for-template-deployment true**
 
        **az keyvault secret set --name adminPassword --vault-name subashtest --value 12345dhdsghzdx**
