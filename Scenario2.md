@@ -16,7 +16,7 @@
    ex: 
        **az keyvault create --location eastus --name subashtest --resource-group subashtest --enabled-for-template-deployment true**
 
-       **az keyvault secret set --name adminPassword --vault-name subashtest --value 12345dhdsghzdx**
+       **az keyvault secret set --name AdminPassword --vault-name subashtest --value 12345dhdsghzdx**
 
 5) Create a release pipeline called template deployment and add the artifacts from the build pipeline on the above step.
    ![](https://user-images.githubusercontent.com/32663037/92257136-55f77b00-eef2-11ea-83dd-f6891581f5bd.png)
