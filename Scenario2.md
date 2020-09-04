@@ -29,6 +29,7 @@
    ![](https://user-images.githubusercontent.com/32663037/92258121-f8642e00-eef3-11ea-8002-25be257b9404.png)
 
 9) The password can be accessed from the keyvault using the below value from the template parameter file.
+
    "adminPassword": {
       "reference": {
         "keyVault": {
