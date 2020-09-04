@@ -37,5 +37,6 @@
         },
         "secretName": "AdminPassword"
     }
-10)
+10) Using variable groups and mapping the variable group to the release pipleine.
+   ![](https://user-images.githubusercontent.com/32663037/92261661-7544d700-eef7-11ea-8277-e5a463b5779b.png)
 
