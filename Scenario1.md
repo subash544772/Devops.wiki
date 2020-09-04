@@ -2,7 +2,7 @@
 2) Create a pipeline called Fastcarz_CI by selecting the pipeline file . Pass the required parameters to build the application.
 3) Once the build is passed the artifacts will be published .
 
-**Create Release Pipelines: Visual Designer **
+**Create Release Pipelines: Visual Designer**
 
 1.Create a release pipeline named as Fast carz deployment 
 2.Add the artifacts from the selected Build Fastcarz_CI using the option from selcting specific branch with tags where will will select to pick the 
