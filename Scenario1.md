@@ -9,4 +9,5 @@
      artifacts from master branch builds.
 3.Create three different Stages Dev,QA,Prod. 
    ![](https://user-images.githubusercontent.com/32663037/92229296-dd2ef980-eec6-11ea-89de-8c11eacc6e4a.png)
+4. 
   
