@@ -2,7 +2,7 @@
 2) Create a pipeline called Fastcarz_CI by selecting the pipeline file . Pass the required parameters to build the application.
 3) Once the build is passed the artifacts will be published .
 
-**Create Release Pipleines: Visual Designer **
+**Create Release Pipelines: Visual Designer **
 
 1.Create a release pipeline named as Fast carz deployment 
 2.Add the artifacts from the selected Build Fastcarz_CI using the option from selcting specific branch with tags where will will select to pick the 
@@ -11,5 +11,7 @@
    ![](https://user-images.githubusercontent.com/32663037/92229296-dd2ef980-eec6-11ea-89de-8c11eacc6e4a.png)
 4. After every release the deployment to development environment will be happening automatically using the trigger after release option.
    ![](https://user-images.githubusercontent.com/32663037/92230238-6d217300-eec8-11ea-9f79-2f268b3c23de.png)
-5) Deployment to QA and Prod will be happening through approval process. below is the configuration.
+5) Deployment to QA and Prod will be happening through approval process. The deployment life cycle will be DEV--->QA--->Prod
+   ![](https://user-images.githubusercontent.com/32663037/92230658-208a6780-eec9-11ea-9b21-eaa2a7ff372e.png)
+ 
   
