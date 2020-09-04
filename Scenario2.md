@@ -4,4 +4,4 @@
 2) Build the ARM template using the azure devops build pipeline using azure-pipelines- 
    template.yml file .
 3) Build the template project using yaml approach and publish the artifacts which will have the template and parameters file.
-4) Build also can be done through azure cli and powershell scripts.
+4) Build and deploy also can be done through azure cli and powershell scripts.(deployresourcegroup.ps1 file added)
