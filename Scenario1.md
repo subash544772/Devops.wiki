@@ -14,5 +14,8 @@
 5) Deployment to QA and Prod will be happening through approval process. The deployment life cycle will be DEV--->QA--->Prod
    ![](https://user-images.githubusercontent.com/32663037/92230658-208a6780-eec9-11ea-9b21-eaa2a7ff372e.png)
    ![](https://user-images.githubusercontent.com/32663037/92230963-91318400-eec9-11ea-8014-38cb8e24a688.png)
+6) In the deployment steps we can add app service deployment tasks one for web and one for the api deployment. We can manage the application configuration and the endpoints by using different variable group specific to environments.
+  
+   
  
   
