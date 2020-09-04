@@ -5,3 +5,13 @@
    template.yml file .
 3) Build the template project using yaml approach and publish the artifacts which will have the template and parameters file.
 4) Build and deploy also can be done through azure cli and powershell scripts.(deployresourcegroup.ps1 file added)
+
+**Create Release Pipelines: Visual Designer**
+
+1) We will create a key vault and add a secret to it, so that you can retrieve the secret while deploying the template.
+2) We can create the key vault manually in portal,powershell and using arm template as well.
+3)key vault should be enabled with enabledForTemplateDeployment property. This property must be true before the template deployment process can access the 
+  secrets that are defined in the key vault.
+4) Adds a secret to the key vault. The secret stores the VM administrator password.
+   ex: az keyvault create --location eastus --name subashtest --resource-group subashtest --enabled-for-template-deployment true
+       az keyvault secret set --name adminPassword --vault-name subashtest --value *******
