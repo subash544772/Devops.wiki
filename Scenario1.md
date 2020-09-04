@@ -9,5 +9,6 @@
      artifacts from master branch builds.
 3.Create three different Stages Dev,QA,Prod. 
    ![](https://user-images.githubusercontent.com/32663037/92229296-dd2ef980-eec6-11ea-89de-8c11eacc6e4a.png)
-4. 
+4. After every release the deployment to development environment will be happening automatically using the trigger after release option.
+   ![](https://user-images.githubusercontent.com/32663037/92230238-6d217300-eec8-11ea-9f79-2f268b3c23de.png)
   
