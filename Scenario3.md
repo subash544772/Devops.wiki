@@ -38,4 +38,6 @@
 6) We can achieve the same using helm chart deployment approach. added three different tasks helm install, helm init and helm upgrade
 
   ![](https://user-images.githubusercontent.com/32663037/92305944-69b1e880-efa9-11ea-98d1-556224aefa03.png)
+ 
+  ![](https://user-images.githubusercontent.com/32663037/92306067-1db37380-efaa-11ea-8a5a-73faeabb3827.png)
    
