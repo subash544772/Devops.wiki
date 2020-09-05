@@ -24,3 +24,4 @@
 
 2)Then we have to create a role called acrpull to fetch the images from the azure container registry.Added a PS file called createroleaks to create the 
     role.
+3)Needs to have the kubernetes manifest file which will have the details about the pod deployment . I have attached a sample manifest file for reference as aks-deployment.yaml.
