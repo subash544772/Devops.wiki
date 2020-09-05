@@ -12,3 +12,12 @@
 
 5)Create a service connection in azure devops to have a connection to the container registry to push the images.
   ![](https://user-images.githubusercontent.com/32663037/92301725-a5d25280-ef83-11ea-8bbd-e993adb7ced2.png)
+
+**Deploy Application**
+
+1) Create  a kubernates cluster either by using azure portal or by using azure cli commands .
+    
+    version=$(az aks get-versions -l eastus --query 'orchestrators[-1].orchestratorVersion' -o tsv)
+    
+    az aks create --resource-group subashtest --name subashtest --enable-addons monitoring --kubernetes-version $version --generate- 
+    ssh-keys --location eastus
