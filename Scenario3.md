@@ -30,3 +30,8 @@
 4) Need to create service connection to the kubernetes cluster using the service connection option in azure devops. We can multipple options using kube config,service account and subscription . I have configured using azure subscription.
 
 ![](https://user-images.githubusercontent.com/32663037/92305761-d5935180-efa7-11ea-9816-8aba3ec7414b.png)
+
+5) Create a release pipeline with the task called deploy to kubernetes.
+
+ ![](https://user-images.githubusercontent.com/32663037/92305831-6407d300-efa8-11ea-82db-e24ddef22f3c.png)
+   
