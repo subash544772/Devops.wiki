@@ -22,5 +22,5 @@
     az aks create --resource-group subashtest --name subashtest --enable-addons monitoring --kubernetes-version $version --generate- 
     ssh-keys --location eastus
 
-2)Then we have to create a role called acrpull to fetch the images from the azure container registry.Added a PS file called createaksrole to create the 
+2)Then we have to create a role called acrpull to fetch the images from the azure container registry.Added a PS file called createroleaks to create the 
     role.
