@@ -1,6 +1,6 @@
 **BUILD Application**
 
-1) Azure pipeline file is created  is created and pushed to the branch master. The same pipeline file needs to be used in the solution file to build the application. You can use azure artifacts feed to restore the solution or using nuget config files.
+1) Azure pipeline file is created and pushed to the branch master. The same pipeline file needs to be used in the solution file to build the application. You can use azure artifacts feed to restore the solution or using nuget config files.
 2) Create a pipeline called Fastcarz_CI by selecting the pipeline file . Pass the required parameters to build the application.
 3) Once the build is passed the artifacts will be published .
 
